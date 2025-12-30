@@ -1,0 +1,3 @@
+# Raw datasets do not need to be tracked
+data/raw/
+# Environments
